@@ -1,0 +1,9 @@
+{
+  "name": "Gambit Hall: 3D Chess",
+  "short_name": "Gambit Hall",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#120d0a",
+  "theme_color": "#140e0b",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
